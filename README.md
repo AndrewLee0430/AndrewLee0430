@@ -7,6 +7,7 @@ By day I lead enterprise GenAI projects at a publicly listed systems integrator.
 ### What I've built
 
 - **[Vela](https://github.com/AndrewLee0430/Vela)**: multilingual, citation-first medical search for healthcare professionals. Built solo, ran in production, archived Oct 2026.
+- - **[ShipReel](https://github.com/AndrewLee0430/shipreel)**: turns a screen recording and release notes into a launch kit. LLMs write JSON, code renders the video.
 - **Sela**: AI co-pilot for aesthetic and dermatology clinics, with physician approval and audit trails built in. (Private repo, case study coming.)
 
 ### What I write about
